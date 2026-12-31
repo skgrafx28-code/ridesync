@@ -16,7 +16,7 @@
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true,
     "types": ["google.maps"]
-    "types": ["vite/client"]
+  
   },
   "include": ["src"]
 }
