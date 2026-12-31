@@ -1,0 +1,19 @@
+{
+  "name": "RideSync — Live Group Navigation",
+  "short_name": "RideSync",
+  "description": "Live group riding map and turn-by-turn navigation where every friend stays visible even after pressing Start.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "categories": ["navigation", "travel", "social"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

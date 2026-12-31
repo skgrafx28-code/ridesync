@@ -1,0 +1,37 @@
+RideSync — Live Group Navigation (Built By SHYAM / Built to RIDE)
+================================================================
+
+NO-GITHUB OPTIONS TO INSTALL ON YOUR PHONE & SHARE WITH FRIENDS:
+
+OPTION 1 — FASTEST FOR YOUR NEXT RIDE (Zero GitHub, Zero Accounts!)
+1. Double-click START-RIDESYNC.bat (keeps RideSync running on your laptop).
+2. Open a second terminal and run:
+     npx cloudflared tunnel --url http://localhost:3001
+   (Or: npx ngrok http 3001)
+3. Copy the https://....trycloudflare.com link it prints!
+4. Paste that HTTPS link directly into your WhatsApp / Telegram group chat.
+5. Every friend taps the link -> installs on Android/iPhone -> joins your live ride!
+
+OPTION 2 — SHARE THIS ZIP ON GOOGLE DRIVE / WHATSAPP
+1. Upload RideSync-Portable.zip to Google Drive (set link to "Anyone with the link can view").
+2. Share the Drive link (or send the .zip file directly) in WhatsApp/Telegram.
+3. Anyone on Windows/Mac can unzip and double-click START-RIDESYNC.bat!
+
+OPTION 3 — TURN INTO A REAL ANDROID .APK (Share APK on WhatsApp / Drive!)
+1. Once you have an HTTPS URL (from Option 1 or Option 4):
+2. Open https://www.pwabuilder.com
+3. Paste your HTTPS URL -> click Start -> Package for Stores -> Android -> Download .APK!
+4. Send the downloaded .apk directly in WhatsApp or Google Drive so Android friends can install it like any regular Android app!
+
+OPTION 4 — PERMANENT 24/7 HOSTING (NO GITHUB NEEDED!)
+Use Railway CLI or Google Cloud Run CLI directly from this folder:
+  - Google Cloud Run: gcloud run deploy ridesync --source . --allow-unauthenticated
+  - Fly.io CLI:       fly launch && fly deploy
+  (Both use the included Dockerfile and support live WebSockets!)
+
+FIRST-TIME APP OPEN (ON YOUR PHONE):
+1. Tap Allow when your phone asks for Location permission.
+2. Enjoy the "Built By SHYAM / Built to RIDE" intro animation!
+3. Tap the Key icon (top right) -> follow the built-in Step 2 guide to paste your free Google Maps Demo Key (from https://mapsplatform.google.com/maps-demo-key).
+4. Tap Rider (top right) -> set your Name, Icon & Color.
+5. Pick destination -> Tap Directions -> Share to WhatsApp group -> Start Riding!

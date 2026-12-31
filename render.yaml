@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ridesync-group-nav
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: VITE_GOOGLE_MAPS_API_KEY
+        sync: false
+      - key: VITE_GOOGLE_MAPS_MAP_ID
+        value: DEMO_MAP_ID
+      - key: NODE_ENV
+        value: production

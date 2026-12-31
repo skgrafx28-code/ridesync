@@ -1,0 +1,35 @@
+{
+  "name": "ridesync-group-nav",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time group riding & live turn-by-turn navigation PWA built on Google Maps Platform",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server/index.js",
+    "dev:all": "node scripts/dev-all.js",
+    "build": "tsc --noEmit && vite build",
+    "preview": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@vis.gl/react-google-maps": "^1.5.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.487.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/google.maps": "^3.58.1",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.6"
+  }
+}
