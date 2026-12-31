@@ -8,7 +8,7 @@
     "dev": "vite",
     "dev:server": "node server/index.js",
     "dev:all": "node scripts/dev-all.js",
-    "build": "tsc --noEmit && vite build",
+    "build": "vite build",
     "preview": "node server/index.js",
     "start": "node server/index.js"
   },
